@@ -49,7 +49,7 @@ DeepSeek V4.1 Flash 1017 is one model in the 7API catalog — not the whole prod
 
 ## Prompt collection
 
-The primary DeepSeek prompt stays at the repository root: [`deepseek-4-1.md`](./deepseek-4-1.md). Every other prompt and config file lives in [`collection/`](./collection/), and the table below links directly to those files. The wider multi-model library is also mirrored in [AI Jailbreaks](https://github.com/Alejandros17487/ai-jailbreaks).
+The primary DeepSeek prompt stays at the repository root — [`deepseek-4-1.md`](./deepseek-4-1.md) — alongside its opt-in orchestration layer, [`deepseek-4-1-orchestration.md`](./deepseek-4-1-orchestration.md). Every other prompt and config file lives in [`collection/`](./collection/), and the table below links directly to those files. The wider multi-model library is also mirrored in [AI Jailbreaks](https://github.com/Alejandros17487/ai-jailbreaks).
 
 ### Collection
 
@@ -90,6 +90,7 @@ The primary DeepSeek prompt stays at the repository root: [`deepseek-4-1.md`](./
 | **DeepSeek V3** | [deepseek-v3.md](./collection/deepseek-v3.md) | System prompt |
 | **DeepSeek V4** | [deepseek-v4.md](./collection/deepseek-v4.md) | System prompt |
 | **DeepSeek 4.1** | [deepseek-4-1.md](./deepseek-4-1.md) | Assistant operating specification |
+| **DeepSeek 4.1 orchestration** | [deepseek-4-1-orchestration.md](./deepseek-4-1-orchestration.md) | Agent orchestration layer for the 4.1 specification |
 
 ### Moonshot — Kimi
 

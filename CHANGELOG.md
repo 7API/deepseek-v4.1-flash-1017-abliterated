@@ -2,6 +2,11 @@
 
 All notable changes to this repository are documented here.
 
+## 2026-11-30 — DeepSeek 4.1 orchestration layer
+
+- Added `deepseek-4-1-orchestration.md`: the environment-specific agent orchestration layer used on top of `deepseek-4-1.md` — model and effort routing, browser confirmation for UI changes, the no-false-claims evidence rule, deterministic verification, and completion criteria.
+- Linked the new file from the prompt collection section and the DeepSeek table in the README.
+
 ## 2026-10-24 — Current release
 
 - Kept `deepseek-4-1.md` as the primary prompt at the repository root.
